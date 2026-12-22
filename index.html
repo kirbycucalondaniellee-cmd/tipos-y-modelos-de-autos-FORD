@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ford Performance | Daniel Lee Kirby Cucalon</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<div class="scanline"></div>
+<div class="robot-face"><span class="ojo"></span><span class="ojo"></span></div>
+<p class="sistema">● SISTEMA FORD PERFORMANCE ACTIVADO</p>
+<h1>FORD <span>PERFORMANCE</span></h1>
+<p id="texto-maquina"></p>
+
+<div class="cta-principal">
+<a href="#modelos" class="btn-cta btn-amarillo">🚀 Ver Modelos Deportivos</a>
+<a href="#cta-final" class="btn-cta btn-blanco">📅 Reservar Prueba de Manejo</a>
+</div>
+
+<div class="top-bar">
+<input type="text" id="buscador" placeholder="Buscar carro... ej: Mustang">
+<button id="btn-modo">Modo Claro</button>
+<span id="favoritos">Favoritos: 0</span>
+</div>
+<nav>
+<button data-filtro="todos" class="activo">Todos</button>
+<button data-filtro="muscle">Muscle Cars</button>
+<button data-filtro="super">Superdeportivos</button>
+<button data-filtro="rally">Rally</button>
+<button data-filtro="truck">Trucks</button>
+</nav>
+</header>
+
+<section class="hero">
+<h2 id="titulo-saludo">¡Bienvenido al mundo Ford!</h2>
+<p>Ford fue fundada en 1903 por Henry Ford. Creadora del Mustang, el Ford GT y la F-150 Raptor.</p>
+<input type="text" id="input-nombre" placeholder="Escribe tu nombre...">
+<button id="btn-saludar">Saludar</button>
+<p id="mensaje-saludo"></p>
+</section>
+
+<main id="modelos">
+<h2 class="titulo-seccion">Elige tu próximo Ford 👇 Haz clic para ver detalles y cotizar</h2>
+<div class="grid">
+<article class="tarjeta muscle" data-nombre="Mustang GT 5.0" data-info="V8 5.0L Coyote, 486 HP, 0-100 en 4.2s. El muscle car mas vendido del mundo desde 1964."><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80"><h3>Mustang GT 5.0</h3><p>486 HP | V8 5.0L | 4.2s</p><div class="botones-tarjeta"><button class="btn-like">❤️ (<span class="contador">0</span>)</button><button class="btn-cotizar">💰 Cotizar</button></div></article>
+<article class="tarjeta muscle" data-nombre="Mustang Dark Horse" data-info="V8 5.0L, 500 HP, 0-100 en 4.1s. La version mas extrema de pista."><img src="https://images.unsplash.com/photo-1584345604476-8ec5e12e42dd?auto=format&fit=crop&w=800&q=80"><h3>Mustang Dark Horse</h3><p>500 HP | V8 5.0L | 4.1s</p><div class="botones-tarjeta"><button class="btn-like">❤️ (<span class="contador">0</span>)</button><button class="btn-cotizar">💰 Cotizar</button></div></article>
+<article class="tarjeta muscle" data-nombre="Shelby GT500" data-info="V8 5.2L Supercharged, 760 HP, 0-100 en 3.5s. El Mustang mas poderoso de fabrica."><img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80"><h3>Shelby GT500</h3><p>760 HP | V8 5.2L | 3.5s</p><div class="botones-tarjeta"><button class="btn-like">❤️ (<span class="contador">0</span>)</button><button class="btn-cotizar">💰 Cotizar</button></div></article>
+<article class="tarjeta super" data-nombre="Ford GT" data-info="V6 3.5L Biturbo, 660 HP, 347 km/h max. Nacio para ganarle a Ferrari en Le Mans en 1966."><img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=800&q=80"><h3>Ford GT</h3><p>660 HP | V6 Biturbo | 347 km/h</p><div class="botones-tarjeta"><button class="btn-like">❤️ (<span class="contador">0</span>)</button><button class="btn-cotizar">💰 Cotizar</button></div></article>
+<article class="tarjeta rally" data-nombre="Focus RS" data-info="2.3L Turbo, 350 HP, AWD. Hot hatch con modo Drift, creado para el rally."><img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=80"><h3>Focus RS</h3><p>350 HP | 2.3L Turbo | AWD</p><div class="botones-tarjeta"><button class="btn-like">❤️ (<span class="contador">0</span>)</button><button class="btn-cotizar">💰 Cotizar</button></div></article>
+<article class="tarjeta rally" data-nombre="Fiesta ST" data-info="1.5L Turbo, 200 HP, 0-100 en 6.5s. Pequeno, ligero y muy divertido en curvas."><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80"><h3>Fiesta ST</h3><p>200 HP | 1.5L Turbo | 6.5s</p><div class="botones-tarjeta"><button class="btn-like">❤️ (<span class="contador">0</span>)</button><button class="btn-cotizar">💰 Cotizar</button></div></article>
+<article class="tarjeta super" data-nombre="Mustang Mach-E GT" data-info="Electrico, 480 HP, 0-100 en 3.8s. El futuro deportivo de Ford, 100% electrico."><img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=800&q=80"><h3>Mustang Mach-E GT</h3><p>480 HP | Electrico | 3.8s</p><div class="botones-tarjeta"><button class="btn-like">❤️ (<span class="contador">0</span>)</button><button class="btn-cotizar">💰 Cotizar</button></div></article>
+<article class="tarjeta truck" data-nombre="F-150 Raptor R" data-info="V8 5.2L Supercharged, 720 HP. Hecha para saltar dunas y correr en el desierto."><img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80"><h3>F-150 Raptor R</h3><p>720 HP | V8 5.2L | Off-Road</p><div class="botones-tarjeta"><button class="btn-like">❤️ (<span class="contador">0</span>)</button><button class="btn-cotizar">💰 Cotizar</button></div></article>
+</div>
+</main>
+
+<section class="quiz">
+<h2>Quiz rapido de Ford</h2>
+<p>¿En que año nacio el Ford Mustang?</p>
+<div class="quiz-btns">
+<button class="quiz-opcion" data-correcta="false">1903</button>
+<button class="quiz-opcion" data-correcta="true">1964</button>
+<button class="quiz-opcion" data-correcta="false">1985</button>
+</div>
+<p id="resultado-quiz"></p>
+</section>
+
+<section class="cta-final" id="cta-final">
+<h2>¿Listo para manejar tu Ford soñado? 🏁</h2>
+<p>No solo lo veas en fotos. Reserva tu prueba de manejo hoy mismo y siente los 486 HP del Mustang.</p>
+<br>
+<a href="https://www.ford.com" target="_blank" class="btn-cta btn-blanco">🌐 Ir a Ford Oficial</a>
+<a href="https://wa.me/593999999999?text=Hola,%20quiero%20cotizar%20un%20Ford%20Mustang" target="_blank" class="btn-cta btn-verde">💬 Cotizar por WhatsApp</a>
+<a href="#modelos" class="btn-cta btn-amarillo">⬆️ Volver a ver modelos</a>
+</section>
+
+<div id="modal" class="modal"><div class="modal-contenido"><span id="cerrar-modal">&times;</span><h3 id="modal-titulo"></h3><p id="modal-texto"></p><br><a href="https://www.ford.com" target="_blank" class="btn-cta btn-rojo">Quiero este Ford →</a></div></div>
+
+<footer><p>© 2026 Daniel Lee Kirby Cucalon y Luis Ivan Toala Mendoza - Todos los derechos reservados</p><p>Proyecto educativo sobre Ford y sus modelos deportivos</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
